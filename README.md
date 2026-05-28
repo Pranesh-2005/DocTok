@@ -4,11 +4,11 @@
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![PyPI version](https://img.shields.io/badge/PyPI-1.0.0-brightgreen.svg)](https://pypi.org/project/token_calculator/)
+[![PyPI version](https://img.shields.io/badge/PyPI-1.0.0-brightgreen.svg)](https://pypi.org/project/doctok/)
 
 **Production-grade token counter for PDF, TXT, DOCX, MD, and PPTX files using real GPT tokenization via tiktoken**
 
-[Features](#features) • [Installation](#installation) • [Quick Start](#quick-start) • [API](#api) • [CLI](#cli)
+[Features](readme.md#features) • [Installation](readme.md#installation) • [Quick Start](#quick-start) • [API](#api) • [CLI](#cli)
 
 </div>
 
