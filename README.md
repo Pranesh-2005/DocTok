@@ -8,7 +8,7 @@
 
 **Production-grade token counter for PDF, TXT, DOCX, MD, and PPTX files using real GPT tokenization via tiktoken**
 
-[Features](readme.md#features) • [Installation](readme.md#installation) • [Quick Start](#quick-start) • [API](#api) • [CLI](#cli)
+[Features](README.md#features) • [Installation](README.md#installation) • [Quick Start](#quick-start) • [API](#api) • [CLI](#cli)
 
 </div>
 
