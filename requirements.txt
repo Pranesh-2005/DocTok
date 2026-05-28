@@ -1,0 +1,6 @@
+tiktoken>=0.5.0
+pymupdf
+python-docx
+python-pptx
+charset-normalizer
+psutil
