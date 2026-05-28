@@ -9,7 +9,7 @@ with open("requirements.txt", "r", encoding="utf-8") as fh:
     requirements = [line.strip() for line in fh if line.strip() and not line.startswith("#")]
 
 setup(
-    name="token_calculator",
+    name="doctok",
     version="1.0.0",
     author="Pranesh",
     author_email="praneshmadhan646@gmail.com",
@@ -42,7 +42,7 @@ setup(
     install_requires=requirements,
     entry_points={
         "console_scripts": [
-            "token_calculator=token_calculator.core:main",
+            "doctok=token_calculator.core:main",
         ],
     },
     keywords="token counter GPT tiktoken PDF DOCX PPTX TXT MD NLP LLM",

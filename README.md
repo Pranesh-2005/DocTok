@@ -38,7 +38,7 @@
 
 ### From PyPI
 ```bash
-pip install token_calculator
+pip install doctok
 ```
 
 ### From source
@@ -55,22 +55,22 @@ pip install -e .
 ### Command Line
 ```bash
 # Count tokens in a single file
-token_calculator document.pdf
+doctok document.pdf
 
 # Process an entire directory
-token_calculator ./documents/
+doctok ./documents/
 
 # Output results as JSON
-token_calculator document.pdf --output results.json --format json
+doctok document.pdf --output results.json --format json
 
 # Compute SHA256 hashes
-token_calculator document.pdf --hash
+doctok document.pdf --hash
 
 # Specify timeout (seconds)
-token_calculator large-file.pdf --timeout 600
+doctok large-file.pdf --timeout 600
 
 # Use multiple workers (default: auto-detected)
-token_calculator ./documents/ --workers 8
+doctok ./documents/ --workers 8
 ```
 
 ### Python API
@@ -94,11 +94,6 @@ results = count_files_batch(
 print(f"Total tokens: {results.total_tokens}")
 print(f"Total pages: {results.total_pages}")
 print(f"Elapsed time: {results.elapsed_sec:.2f}s")
-```
-
-### With Gradio UI (from app.py)
-```bash
-python app.py
 ```
 
 ---
