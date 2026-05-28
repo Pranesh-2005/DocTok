@@ -4,7 +4,7 @@
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![PyPI version](https://img.shields.io/badge/PyPI-1.0.0-brightgreen.svg)](https://pypi.org/project/token-calculator/)
+[![PyPI version](https://img.shields.io/badge/PyPI-1.0.0-brightgreen.svg)](https://pypi.org/project/token_calculator/)
 
 **Production-grade token counter for PDF, TXT, DOCX, MD, and PPTX files using real GPT tokenization via tiktoken**
 
@@ -38,12 +38,7 @@
 
 ### From PyPI
 ```bash
-pip install token-calculator
-```
-
-### With Gradio UI (optional)
-```bash
-pip install token-calculator[gradio]
+pip install token_calculator
 ```
 
 ### From source
@@ -60,22 +55,22 @@ pip install -e .
 ### Command Line
 ```bash
 # Count tokens in a single file
-token-calculator document.pdf
+token_calculator document.pdf
 
 # Process an entire directory
-token-calculator ./documents/
+token_calculator ./documents/
 
 # Output results as JSON
-token-calculator document.pdf --output results.json --format json
+token_calculator document.pdf --output results.json --format json
 
 # Compute SHA256 hashes
-token-calculator document.pdf --hash
+token_calculator document.pdf --hash
 
 # Specify timeout (seconds)
-token-calculator large-file.pdf --timeout 600
+token_calculator large-file.pdf --timeout 600
 
 # Use multiple workers (default: auto-detected)
-token-calculator ./documents/ --workers 8
+token_calculator ./documents/ --workers 8
 ```
 
 ### Python API
@@ -326,7 +321,7 @@ else:
 ## CLI Options
 
 ```
-usage: token-calculator [-h] [-w WORKERS] [-t TIMEOUT] [-o OUTPUT] [--hash] [--format {text,json}] path
+usage: token_calculator [-h] [-w WORKERS] [-t TIMEOUT] [-o OUTPUT] [--hash] [--format {text,json}] path
 
 positional arguments:
   path                  File or directory to process

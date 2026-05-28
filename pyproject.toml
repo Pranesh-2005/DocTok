@@ -3,7 +3,7 @@ requires = ["setuptools>=45", "wheel", "setuptools_scm[toml]>=6.2"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "token-calculator"
+name = "token_calculator"
 version = "1.0.0"
 description = "Production-grade token counter for PDF, TXT, DOCX, MD, and PPTX files using real GPT tokenization via tiktoken"
 readme = "README.md"
@@ -61,7 +61,7 @@ Repository = "https://github.com/Pranesh-2005/Token-Calculator.git"
 "Bug Tracker" = "https://github.com/Pranesh-2005/Token-Calculator/issues"
 
 [project.scripts]
-token-calculator = "token_calculator.core:main"
+token_calculator = "token_calculator.core:main"
 
 [tool.setuptools]
 packages = ["token_calculator"]

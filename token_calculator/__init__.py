@@ -13,8 +13,8 @@ Examples:
         >>> print(f"Total: {results.total_tokens}")
 
     CLI:
-        $ token-calculator document.pdf
-        $ token-calculator ./documents/ --workers 8 --output results.json
+        $ token_calculator document.pdf
+        $ token_calculator ./documents/ --workers 8 --output results.json
 """
 
 from .core import (
@@ -35,7 +35,7 @@ from .core import (
 
 __version__ = "1.0.0"
 __author__ = "Pranesh"
-__email__ = "your.email@example.com"
+__email__ = "praneshmadhan646@gmail.com"
 __license__ = "MIT"
 __description__ = "Production-grade token counter for PDF, TXT, DOCX, MD, and PPTX files using real GPT tokenization via tiktoken"
 
