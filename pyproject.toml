@@ -1,0 +1,85 @@
+[build-system]
+requires = ["setuptools>=45", "wheel", "setuptools_scm[toml]>=6.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "token-calculator"
+version = "1.0.0"
+description = "Production-grade token counter for PDF, TXT, DOCX, MD, and PPTX files using real GPT tokenization via tiktoken"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Pranesh", email = "praneshmadhan646@gmail.com"}
+]
+maintainers = [
+    {name = "Pranesh", email = "praneshmadhan646@gmail.com"}
+]
+keywords = ["token", "counter", "gpt", "tiktoken", "pdf", "docx", "pptx", "nlp", "llm", "rag"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Topic :: Text Processing :: Linguistic",
+    "Topic :: Office/Business",
+    "Development Status :: 5 - Production/Stable",
+]
+
+dependencies = [
+    "tiktoken",
+    "pymupdf",
+    "python-docx",
+    "python-pptx",
+    "charset-normalizer",
+    "psutil",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "black",
+    "flake",
+    "mypy",
+    "isort",
+]
+gradio = [
+    "gradio",
+]
+
+[project.urls]
+Homepage = "https://github.com/Pranesh-2005/Token-Calculator"
+Documentation = "https://github.com/Pranesh-2005/Token-Calculator#readme"
+Repository = "https://github.com/Pranesh-2005/Token-Calculator.git"
+"Bug Tracker" = "https://github.com/Pranesh-2005/Token-Calculator/issues"
+
+[project.scripts]
+token-calculator = "token_calculator.core:main"
+
+[tool.setuptools]
+packages = ["token_calculator"]
+
+[tool.black]
+line-length = 100
+target-version = ['py38']
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.mypy]
+python_version = "3.8"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --cov=token_calculator --cov-report=html"
