@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "doctok"
-version = "1.0.0"
+version = "1.0.1"
 description = "Production-grade token counter for PDF, TXT, DOCX, MD, and PPTX files using real GPT tokenization via tiktoken"
 readme = "README.md"
 requires-python = ">=3.8"

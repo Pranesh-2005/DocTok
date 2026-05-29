@@ -10,7 +10,7 @@ with open("requirements.txt", "r", encoding="utf-8") as fh:
 
 setup(
     name="doctok",
-    version="1.0.0",
+    version="1.0.1",
     author="Pranesh",
     author_email="praneshmadhan646@gmail.com",
     description="Production-grade token counter for PDF, TXT, DOCX, MD, and PPTX files using real GPT tokenization",
